@@ -1,0 +1,6 @@
+{
+  "name": "ThermoSpot",
+  "description": "Minimalist real-time temperature display in degrees Fahrenheit with live camera viewfinder aiming and hardware temperature sensing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

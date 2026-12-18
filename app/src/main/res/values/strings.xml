@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ThermoSpot</string>
+    <string name="unit_fahrenheit">°F</string>
+    <string name="temperature_placeholder">--.-</string>
+    <string name="status_ir_sensor">IR TARGET SENSOR</string>
+    <string name="status_ambient_sensor">AMBIENT SENSOR</string>
+    <string name="status_calibrating">READING SENSOR…</string>
+    <string name="status_no_sensor_badge">NO TEMPERATURE SENSOR</string>
+    <string name="status_no_sensor_detail">This device does not have an infrared or ambient temperature sensor.</string>
+    <string name="camera_permission_note">Camera access is off · Showing sensor display</string>
+    <string name="cd_target_reticle">Temperature measurement target reticle</string>
+    <string name="cd_temperature_display">Current temperature reading in degrees Fahrenheit</string>
+    <string name="cd_camera_viewfinder">Live camera viewfinder showing what the phone is pointed at</string>
+</resources>
